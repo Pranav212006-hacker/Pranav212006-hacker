@@ -57,9 +57,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤝 Servako</h4>
-      Service bidding & reverse-auction marketplace: customers post needs, providers bid.
-      <br/><br/>
+      <h4>🤝 <a href="https://www.servako.com/">Servako</a> · <a href="https://www.servako.com/"><img src="https://img.shields.io/badge/Live-servako.com-2E7D32?style=flat-square" alt="Live site" /></a></h4>
+      Service bidding & reverse-auction marketplace: customers post what they need, local providers compete with bids.
+      <ul>
+        <li>Post a service request → receive bids → compare → pick a provider</li>
+        <li>Flutter Android app + React web app on one Firebase backend</li>
+        <li>Cloudinary for photos and media</li>
+      </ul>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
