@@ -44,6 +44,20 @@
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
     </td>
     <td width="50%" valign="top">
+      <h4>🗂️ <a href="https://github.com/Pranav212006-hacker/filekosh">FileKosh</a> · <a href="https://pranav212006-hacker.github.io/filekosh/"><img src="https://img.shields.io/badge/Live-Try_it-5B3DF5?style=flat-square" alt="Live site" /></a></h4>
+      Private file toolkit: convert, compress, edit and sign PDFs & images <b>without uploading</b> anything.
+      <ul>
+        <li><b>28 tools</b>: PDF merge/split/compress/edit/sign, PDF ↔ Word, HEIC/JPG/PNG/WEBP</li>
+        <li>Exam photo & signature maker for exact pixels, KB and DPI</li>
+        <li>OCR in English, Hindi & Marathi; works offline as a PWA</li>
+      </ul>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" />
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🎯 <a href="https://github.com/Pranav212006-hacker/aerial-threat-detection">Aerial Threat Detection</a></h4>
       Offline AI app that detects objects in aerial and drone images.
       <ul>
@@ -55,8 +69,6 @@
       <img src="https://img.shields.io/badge/LiteRT-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>🤝 <a href="https://github.com/Pranav212006-hacker/servako">Servako</a> · <a href="https://www.servako.com/"><img src="https://img.shields.io/badge/Live-servako.com-2E7D32?style=flat-square" alt="Live site" /></a></h4>
       Service bidding & reverse-auction marketplace: customers post what they need, local providers compete with bids.
@@ -69,7 +81,9 @@
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h4>🗑️ Mr. Bin</h4>
       IoT smart waste management with live bin fill levels and GPS tracking (published paper).
       <br/><br/>
