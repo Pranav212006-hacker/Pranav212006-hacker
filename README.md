@@ -57,7 +57,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤝 <a href="https://www.servako.com/">Servako</a> · <a href="https://www.servako.com/"><img src="https://img.shields.io/badge/Live-servako.com-2E7D32?style=flat-square" alt="Live site" /></a></h4>
+      <h4>🤝 <a href="https://github.com/Pranav212006-hacker/servako">Servako</a> · <a href="https://www.servako.com/"><img src="https://img.shields.io/badge/Live-servako.com-2E7D32?style=flat-square" alt="Live site" /></a></h4>
       Service bidding & reverse-auction marketplace: customers post what they need, local providers compete with bids.
       <ul>
         <li>Post a service request → receive bids → compare → pick a provider</li>
